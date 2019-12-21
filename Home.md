@@ -4,5 +4,5 @@ Here you will find much details about how to utilize Quickstart-Bootstrap within
 
 * Setup Quickstart-Bootstrap
   * [Server Setup](/mhmaem/quickstart-bootstrap/wiki/Server-Setup)
-  * App Setup
+  * [App Setup](mhmaem/quickstart-bootstrap/wiki/App-Setup)
 * Extend Quickstart-Bootstrap
