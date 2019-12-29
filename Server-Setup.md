@@ -10,7 +10,7 @@ As backend is built mainly in Java, you need to assure there is JDK 8-11 install
 `docker-compose up` <br><br>
 
 # Setup Java back-end
-* (optional) modify the _**application.properties**_ file in the folder _**qquickstart-bootstrap/quickstart-bootstrap-backend/src/main/resources/**_ if you want to change the backend configurations (changes of this file must reflect changes in the _**docker-compose.yml**_ file)
+* (optional) modify the _**application.properties**_ file in the folder _**quickstart-bootstrap/quickstart-bootstrap-backend/src/main/resources/**_ if you want to change the backend configurations (changes of this file must reflect changes in the _**docker-compose.yml**_ file)
 * Run the command to start the server in the main project folder _**quickstart-bootstrap-backend**_<br><br>
 `mvn compile quarkus:dev` <br><br>
 * If you will use the app component, most probably will need need to activate the push notifications functionality, so you will need to add the _**FCM Server key**_ in the _**NotificationsSender.java**_ file in the folder _**quickstart-bootstrap/quickstart-bootstrap-backend/src/main/java/com/mhmaem/bootstrap/notifications/**_<br><br>
