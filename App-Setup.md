@@ -1,6 +1,6 @@
 App component of Quickstart Bootstrap consists of a fluster app (currently targets android platform only), which provide many useful functionalities out of the box
 
-# Set App
+# Setup App
 Few steps are required to get the App component up and running:
 * Install Flutter framework
 * Install Android Studio (recommended) or MS Code IDE
